@@ -1,0 +1,26 @@
+﻿# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.build/
+dist/
+build/
+
+# venv & editor
+.venv/
+env/
+.vscode/
+.idea/
+
+# Tkinter/GUI build/cache
+*.spec
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# temp
+*.tmp
+*.bak
